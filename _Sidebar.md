@@ -11,6 +11,7 @@
 - [Users and administration](Users-and-Administration)
 - [Single sign-on](Single-Sign-On)
 - [Exchange rates](Exchange-Rates)
+- [Fuel stations and the map](Map)
 - [Updates](Updates)
 - [Backups](Backups)
 - [Deleted entries](Deleted-Entries)
